@@ -757,7 +757,7 @@ let selectedLockAPY = 12;
 let currentCreator = '';
 
 const users = [
-  {name:'Vishal Saini',handle:'@wylerchain',avatar:'🚀',banner:'linear-gradient(135deg,#6C5CE7,#3B82F6)',bio:'Founder of WylerChain. Building the future of creator economy on Web3.',followers:'12.4K',tips:'892',color:'#6C5CE7'},
+  {name:'Wyler Chain',handle:'@wylerchain',avatar:'🚀',banner:'linear-gradient(135deg,#6C5CE7,#3B82F6)',bio:'Founder of WylerChain. Building the future of creator economy on Web3.',followers:'12.4K',tips:'892',color:'#6C5CE7'},
   {name:'CryptoArtist',handle:'@cryptoartist',avatar:'🎨',banner:'linear-gradient(135deg,#F59E0B,#F97316)',bio:'Digital artist creating NFT collections. 200+ pieces sold on WylerChain.',followers:'8.1K',tips:'1,240',color:'#F59E0B'},
   {name:'Web3 Dev',handle:'@web3dev',avatar:'⚡',banner:'linear-gradient(135deg,#10B981,#06B6D4)',bio:'Building dApps on WylerChain. SDK tutorials and dev content daily.',followers:'5.6K',tips:'567',color:'#10B981'},
   {name:'Music Creator',handle:'@musiccreator',avatar:'🎵',banner:'linear-gradient(135deg,#EC4899,#8B5CF6)',bio:'Indie musician tokenizing music. Buy my tracks as NFTs on WylerChain.',followers:'4.2K',tips:'445',color:'#EC4899'},
